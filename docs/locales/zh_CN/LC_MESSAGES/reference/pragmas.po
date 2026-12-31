@@ -7,14 +7,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Idris2 0.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-05-16 09:52+0800\n"
+"POT-Creation-Date: 2026-12-31 16:07+0800\n"
 "PO-Revision-Date: 2022-09-03 13:48+0000\n"
 "Last-Translator: grass <hi@grass.show>\n"
 "Language-Team: Chinese (Simplified) <>\n"
+"Language: zh_CN\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.10.3\n"
+"Generated-By: Babel 2.17.0\n"
 
 #: ../source/reference/pragmas.rst:3 9f0a24a388fa49da8a66a80e2a231c86
 msgid "Pragmas"
@@ -27,7 +28,10 @@ msgid ""
 "using the same pragma while others apply to the following declaration. A "
 "small niche of pragmas apply directly to one or more arguments instead of"
 " the code following the pragma (like the `%name` pragma described below)."
-msgstr "Idris2 支持多种编译指示（以 `%` 前缀标识）。有些编译指示会改变编译器行为，直到再次用同名指示恢复；有些则只作用于紧随其后的声明。还有一小部分编译指示直接作用于一个或多个参数，而不是后续代码（如下文 `%name` 指示）。"
+msgstr ""
+"Idris2 支持多种编译指示（以 `%` "
+"前缀标识）。有些编译指示会改变编译器行为，直到再次用同名指示恢复；有些则只作用于紧随其后的声明。还有一小部分编译指示直接作用于一个或多个参数，而不是后续代码（如下文"
+" `%name` 指示）。"
 
 #: ../source/reference/pragmas.rst:14 2b131d1e21484efc89ed7129a30aa397
 msgid ""
@@ -60,7 +64,9 @@ msgid ""
 "``total``, ``covering``, or ``partial``.  The value is initially set to "
 "``covering`` unless the ``--total`` command line switch is used, which "
 "sets it to ``total``."
-msgstr "设置函数的默认完备性要求，可选值为 ``total``、``covering`` 或 ``partial``。默认值为 ``covering``，除非使用命令行参数 ``--total``，此时默认值为 ``total``。"
+msgstr ""
+"设置函数的默认完备性要求，可选值为 ``total``、``covering`` 或 ``partial``。默认值为 "
+"``covering``，除非使用命令行参数 ``--total``，此时默认值为 ``total``。"
 
 #: ../source/reference/pragmas.rst:37 ef42794629bb48ec99664ea326b15fc7
 msgid "``%builtin``"
@@ -97,9 +103,11 @@ msgstr "``%ambiguity_depth``"
 #: ../source/reference/pragmas.rst:62 43b585409fc544689c4cf1696eb9a284
 msgid ""
 "Set how deep nested ambiguous names can be before Idris gives up. The "
-"default is 3, increashing this will effect compiler performance. For more"
-" details, see :ref:`ambiguous-name-resolution`."
-msgstr "设置 Idris 解析嵌套歧义名称的最大深度，超出则放弃。默认值为 3，增大该值会影响编译性能。详见 :ref:`ambiguous-name-resolution`。"
+"default is 3, increasing this will effect compiler performance. For more "
+"details, see :ref:`ambiguous-name-resolution`."
+msgstr ""
+"设置 Idris 解析嵌套歧义名称的最大深度，超出则放弃。默认值为 3，增大该值会影响编译性能。详见 :ref:`ambiguous-name-"
+"resolution`。"
 
 #: ../source/reference/pragmas.rst:66 8fef618a212e4d6fa2960d219eb9d36d
 msgid "``%totality_depth``"
@@ -111,7 +119,9 @@ msgid ""
 "checking totality.  For instance `Just xs` is smaller than `Just (x :: "
 "xs)` if Idris looks under the matching constructor. The default value is "
 "5.  Increasing the value may slow down totality checking."
-msgstr "设置 Idris 检查完备性时递归匹配构造子的最大层数。例如，若允许深入匹配构造子，则 `Just xs` 小于 `Just (x :: xs)`。默认值为 5，增大该值会降低检查速度。"
+msgstr ""
+"设置 Idris 检查完备性时递归匹配构造子的最大层数。例如，若允许深入匹配构造子，则 `Just xs` 小于 `Just (x :: "
+"xs)`。默认值为 5，增大该值会降低检查速度。"
 
 #: ../source/reference/pragmas.rst:73 e85712ae717e45b1b360f8b753aea7fe
 msgid "``%auto_implicit_depth``"
@@ -205,7 +215,9 @@ msgid ""
 "pragma. For example, instead of using ``--directive "
 "extraRuntime=mycode.ss`` on the command line for the chez backend, you "
 "can write:"
-msgstr "可以用 ``%cg`` 指示在源码中包含代码生成指令。例如，chez 后端下可用 ``%cg`` 代替命令行参数 ``--directive extraRuntime=mycode.ss``："
+msgstr ""
+"可以用 ``%cg`` 指示在源码中包含代码生成指令。例如，chez 后端下可以不用命令行参数 ``--directive "
+"extraRuntime=mycode.ss``，而是直接写："
 
 #: ../source/reference/pragmas.rst:150 b893e2952535414684c85650242901f5
 #, python-format
@@ -215,7 +227,9 @@ msgid ""
 "modules, including transitive imports, will aggregate. All of the "
 "directives given in the source are stored in the module, but only the "
 "directives for the current codegen are used at link time."
-msgstr "``%cg`` 指示后跟代码生成器名称和指令，以换行结束。导入模块（包括传递导入）的指令会聚合。所有源码中的指令都会存储在模块中，但链接时只使用当前代码生成器的指令。"
+msgstr ""
+"``%cg`` "
+"指示后跟代码生成器名称和指令，以换行结束。导入模块（包括传递导入）的指令会聚合。所有源码中的指令都会存储在模块中，但链接时只使用当前代码生成器的指令。"
 
 #: ../source/reference/pragmas.rst:155 71a5a91a18c84efd8e25380e1d2664e9
 msgid ""
@@ -224,7 +238,9 @@ msgid ""
 "codegen is deduplicated.  And the javascript backend gives the "
 "``minimal`` directive priority over the ``compact`` directive if both are"
 " present."
-msgstr "指令的聚合方式取决于代码生成器和具体指令。例如，Chez 代码生成器的 ``extraRuntime`` 指令会去重；JavaScript 后端若同时存在 ``minimal`` 和 ``compact``，则优先采用 ``minimal``。"
+msgstr ""
+"指令的聚合方式取决于代码生成器和具体指令。例如，Chez 代码生成器的 ``extraRuntime`` 指令会去重；JavaScript "
+"后端若同时存在 ``minimal`` 和 ``compact``，则优先采用 ``minimal``。"
 
 #: ../source/reference/pragmas.rst:159 c747e2090c4c400bb1ef1ead96083deb
 msgid ""
@@ -297,9 +313,8 @@ msgstr "``%hide``"
 #: ../source/reference/pragmas.rst:235 98187e5d037e4abcab8147ac6307098c
 msgid ""
 "Hide a definition from imports. This is particularly useful when you are "
-"re-definiing functions or types from a module but still need to import "
-"it."
-msgstr "隐藏某个定义，使其在被导入时不可见。对于需要重定义模块中的函数或类型但仍需导入该模块时尤其有用。"
+"re-defining functions or types from a module but still need to import it."
+msgstr "隐藏某个定义，使其在导入时不可见。对于需要重定义模块中的函数或类型但仍需导入该模块时尤其有用。"
 
 #: ../source/reference/pragmas.rst:248 e99faed9da644581aeda3f1b7d25171d
 msgid "You can also hide fixity declarations if you need to redefine your own."
@@ -377,7 +392,9 @@ msgid ""
 "for each backend is given in an indented block of string expressions, "
 "similar to ``%foreign``.  Currently this pragma is only supported by the "
 "javascript backend."
-msgstr "将 Idris 函数导出到底层宿主语言。每个后端的名称在缩进的字符串表达式块中指定，类似 ``%foreign``。目前仅 JavaScript 后端支持该指示。"
+msgstr ""
+"将 Idris 函数导出到底层宿主语言。每个后端的名称在缩进的字符串表达式块中指定，类似 ``%foreign``。目前仅 JavaScript "
+"后端支持该指示。"
 
 #: ../source/reference/pragmas.rst:320 7abfecd15a9c48efbf21b4c416446e28
 msgid "``%nomangle``"
@@ -402,7 +419,9 @@ msgid ""
 " and :ref:`auto-implicit-arguments` for more).  Hints are used internally"
 " for instance resolution and non-named instances are automatically tagged"
 " with ``%hint``."
-msgstr "将函数标记为 ``auto`` 搜索用（详见 :ref:`auto-implicits` 和 :ref:`auto-implicit-arguments`）。Hint 在实例解析时内部使用，未命名实例会自动加上 ``%hint``。"
+msgstr ""
+"将函数标记为 ``auto`` 搜索用（详见 :ref:`auto-implicits` 和 :ref:`auto-implicit-"
+"arguments`）。Hint 在实例解析时内部使用，未命名实例会自动加上 ``%hint``。"
 
 #: ../source/reference/pragmas.rst:334 609e3fecc4c14234b7c3b288d18f9a32
 #, python-format
@@ -436,7 +455,9 @@ msgid ""
 " fill in the function rather than specifying the name. The function name "
 "must be explicitly handled in the codegen. It is used for functions like "
 "``prim__newIORef`` in the prelude."
-msgstr "声明函数由外部实现，但由代码生成器补全实现而非指定名称。函数名需在代码生成器中显式处理。常用于 prelude 中如 ``prim__newIORef`` 之类的函数。"
+msgstr ""
+"声明函数由外部实现，但由代码生成器补全实现而非指定名称。函数名需在代码生成器中显式处理。常用于 prelude 中如 "
+"``prim__newIORef`` 之类的函数。"
 
 #: ../source/reference/pragmas.rst:353 7a43c5029efc4cbdb94c92795cb31cb9
 msgid "``%macro``"
@@ -506,7 +527,9 @@ msgid ""
 "Define the function used to interpret literal integers. In the prelude, "
 "it is set to ``fromInteger``, so a literal ``2`` is elaborated to "
 "``fromInteger 2``."
-msgstr "定义用于解释整数字面量的函数。在 prelude 中设为 ``fromInteger``，因此字面量 ``2`` 会被 elaboration 为 ``fromInteger 2``。"
+msgstr ""
+"定义用于解释整数字面量的函数。在 prelude 中设为 ``fromInteger``，因此字面量 ``2`` 会被 elaboration 为"
+" ``fromInteger 2``。"
 
 #: ../source/reference/pragmas.rst:404 ce36cd698c38471c8b43c02a2a3157d9
 #, python-format
@@ -518,7 +541,9 @@ msgid ""
 "Define the function used to interpret literal strings. In the prelude, it"
 " is set to ``fromString``, so a literal ``\"idris\"`` is elaborated to "
 "``fromString \"idris\"``."
-msgstr "定义用于解释字符串字面量的函数。在 prelude 中设为 ``fromString``，因此字面量 ``\"idris\"`` 会被 elaboration 为 ``fromString \"idris\"``。"
+msgstr ""
+"定义用于解释字符串字面量的函数。在 prelude 中设为 ``fromString``，因此字面量 ``\"idris\"`` 会被 "
+"elaboration 为 ``fromString \"idris\"``。"
 
 #: ../source/reference/pragmas.rst:415 76fc5b2c16e941d7b81752b57cc21e20
 #, python-format
@@ -530,7 +555,9 @@ msgid ""
 "Define the function used to interpret literal characters. In the prelude,"
 " it is set to ``fromChar``, so a literal ```x```` is elaborated to "
 "``fromChar 'x'``."
-msgstr "定义用于解释字符字面量的函数。在 prelude 中设为 ``fromChar``，因此字面量 ```x``` 会被 elaboration 为 ``fromChar 'x'``。"
+msgstr ""
+"定义用于解释字符字面量的函数。在 prelude 中设为 ``fromChar``，因此字面量 ```x``` 会被 elaboration 为 "
+"``fromChar 'x'``。"
 
 #: ../source/reference/pragmas.rst:425 80203fe4ce644a188e9fbced4cdbc42d
 #, python-format
@@ -542,7 +569,9 @@ msgid ""
 "Define the function used to interpret literal numbers with a decimal in "
 "them. In the prelude, it is set to ``fromDouble``, so a literal "
 "```2.0```` is elaborated to ``fromDouble 2.0``."
-msgstr "定义用于解释带小数点数字字面量的函数。在 prelude 中设为 ``fromDouble``，因此字面量 ```2.0``` 会被 elaboration 为 ``fromDouble 2.0``。"
+msgstr ""
+"定义用于解释带小数点数字字面量的函数。在 prelude 中设为 ``fromDouble``，因此字面量 ```2.0``` 会被 "
+"elaboration 为 ``fromDouble 2.0``。"
 
 #: ../source/reference/pragmas.rst:436 9c94fd71dab64c1f9f9dc528f62b1a7e
 msgid "Reflection Literals"
@@ -593,7 +622,9 @@ msgid ""
 " It takes an elaborator script as an argument which runs in the ``Elab`` "
 "monad, has access to Idris' type-checking machinery, and can generate "
 "code."
-msgstr "``%runElab`` 可用于顶层或表达式中。它接受一个 elaborator 脚本作为参数，在 ``Elab`` monad 中运行，可访问 Idris 的类型检查机制并生成代码。"
+msgstr ""
+"``%runElab`` 可用于顶层或表达式中。它接受一个 elaborator 脚本作为参数，在 ``Elab`` monad 中运行，可访问 "
+"Idris 的类型检查机制并生成代码。"
 
 #: ../source/reference/pragmas.rst:495 de6d04c7dfe04d2381cdb11f95454536
 #, python-format
@@ -638,10 +669,15 @@ msgid ""
 "abstracts over the value syntactically, rather than by value, and can "
 "significantly speed up elaboration where large types are involved, at a "
 "cost of being less general. Try it if \"with\" is slow."
-msgstr "``%syntactic`` 可出现在 ``with`` 关键字后。它以语法方式抽象值而非按值抽象，在涉及大型类型时可显著加快 elaboration，但通用性较低。如果 ``with`` 很慢可尝试此指示。"
+msgstr ""
+"``%syntactic`` 可出现在 ``with`` 关键字后。它以语法方式抽象值而非按值抽象，在涉及大型类型时可显著加快 "
+"elaboration，但通用性较低。如果 ``with`` 很慢可尝试此指示。"
 
 #: ../source/reference/pragmas.rst:517 fd2234225fae4e92be14346d58243d3c
 msgid ""
 "https://github.com/stefan-hoeck/idris2-elab-"
 "util/blob/main/src/Doc/Index.md"
-msgstr "https://github.com/stefan-hoeck/idris2-elab-util/blob/main/src/Doc/Index.md"
+msgstr ""
+"https://github.com/stefan-hoeck/idris2-elab-"
+"util/blob/main/src/Doc/Index.md"
+

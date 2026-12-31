@@ -7,14 +7,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Idris2 0.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-05-16 09:52+0800\n"
+"POT-Creation-Date: 2026-12-31 16:07+0800\n"
 "PO-Revision-Date: 2022-09-03 13:48+0000\n"
 "Last-Translator: grass <hi@grass.show>\n"
 "Language-Team: Chinese (Simplified) <>\n"
+"Language: zh_CN\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.10.3\n"
+"Generated-By: Babel 2.17.0\n"
 
 #: ../source/reference/literate.rst:5 2d0f07086d2d45a383a7d2f4cbbbfac1
 msgid "Literate Programming"
@@ -32,15 +33,18 @@ msgid ""
 "Anything else is ignored. Idris2 also provides support for recognising "
 "both 'visible' and 'invisible' code blocks using 'native features' of "
 "each literate style."
-msgstr "unlit 设计时假定正在解析类似 markdown 的语言。unlit 由词法分析器（Lexer）根据指定的文学风格识别代码块和代码行，其他内容会被忽略。Idris2 还支持利用各文学风格的\"原生特性\"识别\"可见\"和\"不可见\"代码块。"
+msgstr ""
+"unlit 设计时假定正在解析类似 markdown 的语言。unlit "
+"由词法分析器（Lexer）根据指定的文学风格识别代码块和代码行，其他内容会被忽略。Idris2 "
+"还支持利用各文学风格的\"原生特性\"识别\"可见\"和\"不可见\"代码块。"
 
 #: ../source/reference/literate.rst:14 b2976de2f416432290305682426d3f66
 msgid "A literate style consists of:"
 msgstr "一种文学风格包括："
 
 #: ../source/reference/literate.rst:16 4035ead7a32f4095845d7004eaddc5f1
-msgid "a list of String encoded code block deliminators;"
-msgstr "一组字符串形式的代码块分隔符；"
+msgid "a list of String encoded code block delimiters;"
+msgstr "一组以字符串编码的代码块分隔符；"
 
 #: ../source/reference/literate.rst:17 38e8ff3820ca4f8b9a38808b8f08b353
 msgid "a list of line indicators; and"
@@ -56,7 +60,9 @@ msgid ""
 "code blocks we treat everything as code until we reach the closing "
 "deliminator. This means that use of verbatim modes in a literate file "
 "will also be treated as active code."
-msgstr "词法分析采用简单且贪婪的方式：一旦进入代码块，直到遇到结束分隔符前，所有内容都视为代码。这意味着在文学文件中使用 verbatim 模式也会被视为活跃代码。"
+msgstr ""
+"词法分析采用简单且贪婪的方式：一旦进入代码块，直到遇到结束分隔符前，所有内容都视为代码。这意味着在文学文件中使用 verbatim "
+"模式也会被视为活跃代码。"
 
 #: ../source/reference/literate.rst:23 0f8c3c6388d043c7a4ea2585d9de4dd4
 msgid ""
@@ -65,7 +71,9 @@ msgid ""
 "intelligent processing of literate documents using a pandoc like library "
 "in Idris such as: `Edda <https://github.com/jfdm/edda>`_ would also be "
 "welcome."
-msgstr "未来应支持文学 ``LaTeX`` 文件及其他常见文档格式。更重要的是，欢迎在 Idris 中用类似 pandoc 的库（如 `Edda <https://github.com/jfdm/edda>`_）对文学文档进行更智能的处理。"
+msgstr ""
+"未来应支持文学 ``LaTeX`` 文件及其他常见文档格式。更重要的是，欢迎在 Idris 中用类似 pandoc 的库（如 `Edda "
+"<https://github.com/jfdm/edda>`_）对文学文档进行更智能的处理。"
 
 #: ../source/reference/literate.rst:28 1b46b8185e3e4120aa7f2ac862badf35
 msgid "Bird Style Literate Files"
@@ -82,14 +90,18 @@ msgid ""
 "Bird notation is a classic literate mode found in Haskell (and Orwell), "
 "in which visible code lines begin with ``>`` and hidden lines with ``<``."
 " Other lines are treated as documentation."
-msgstr "Bird 记号是一种经典的文学编程模式，见于 Haskell（和 Orwell），其中可见代码行以 ``>`` 开头，隐藏行以 ``<`` 开头，其他行视为文档。"
+msgstr ""
+"Bird 记号是一种经典的文学编程模式，见于 Haskell（和 Orwell），其中可见代码行以 ``>`` 开头，隐藏行以 ``<`` "
+"开头，其他行视为文档。"
 
 #: ../source/reference/literate.rst:38 ce5dc07609534ee5b404895b15c33096
 msgid ""
 "We have diverged from ``lhs2tex`` in which ``<`` is traditionally used to"
 " display inactive code. Bird-style is presented as is, and we recommended"
 " use of the other styles for much more comprehensive literate mode."
-msgstr "我们与传统 ``lhs2tex`` 有所不同，后者用 ``<`` 显示非活跃代码。Bird 风格按原样呈现，建议使用其他风格以获得更全面的文学编程体验。"
+msgstr ""
+"我们与传统 ``lhs2tex`` 有所不同，后者用 ``<`` 显示非活跃代码。Bird "
+"风格按原样呈现，建议使用其他风格以获得更全面的文学编程体验。"
 
 #: ../source/reference/literate.rst:42 36c81d7b72554061a129473ac969d8a2
 msgid "Embedding in Markdown-like documents"
@@ -102,7 +114,9 @@ msgid ""
 "Idris2 also provides support for recognising both 'visible' and "
 "'invisible' code blocks and lines in both CommonMark and OrgMode "
 "documents using native code blocks and lines.."
-msgstr "虽然 Bird 风格文学模式很有用，但不太适合现代的 markdown 类标记（如 Org-Mode 和 CommonMark）。Idris2 也支持在 CommonMark 和 OrgMode 文档中用原生代码块和代码行识别\"可见\"和\"不可见\"代码块及行。"
+msgstr ""
+"虽然 Bird 风格文学模式很有用，但不太适合现代的 markdown 类标记（如 Org-Mode 和 CommonMark）。Idris2 "
+"也支持在 CommonMark 和 OrgMode 文档中用原生代码块和代码行识别\"可见\"和\"不可见\"代码块及行。"
 
 #: ../source/reference/literate.rst:49 7aa258ad033043af9651fd97c8f26813
 msgid "The idea being is that:"
@@ -165,7 +179,9 @@ msgid ""
 "We treat Markdown files with an extension of ``.md`` or ``.markdown`` and"
 " Djot files with an extension of ``.dj`` as CommonMark style literate "
 "files."
-msgstr "扩展名为 ``.md`` 或 ``.markdown`` 的 Markdown 文件，以及扩展名为 ``.dj`` 的 Djot 文件，被视为 CommonMark 风格文学文件。"
+msgstr ""
+"扩展名为 ``.md`` 或 ``.markdown`` 的 Markdown 文件，以及扩展名为 ``.dj`` 的 Djot 文件，被视为 "
+"CommonMark 风格文学文件。"
 
 #: ../source/reference/literate.rst:91 d7788f9bb78945978eef37281b7b2fe2
 msgid ""
@@ -177,7 +193,10 @@ msgstr "CommonMark 中不带选项的 idris 源代码块会被识别为可见代
 msgid ""
 "Comment blocks of the form ``<!-- idris\\n ... \\n-->`` are treated as "
 "invisible code blocks::"
-msgstr "形如 ``<!-- idris\n ... \n-->`` 的注释块会被视为不可见代码块："
+msgstr ""
+"形如 ``<!-- idris\n"
+" ... \n"
+"-->`` 的注释块会被视为不可见代码块："
 
 #: ../source/reference/literate.rst:107 ../source/reference/literate.rst:200
 #: 5bf872f2d7f54dc5a8e22c9bcbf71d90 891d3a64a1dc4d818e06036a399e1861
@@ -246,7 +265,10 @@ msgstr "设置为 Idris 语言的代码块会被识别为可见代码块："
 msgid ""
 "Comment blocks of the form ``/* idris\\n ... \\n*/`` are treated as "
 "invisible code blocks::"
-msgstr "形如 ``/* idris\n ... \n*/`` 的注释块会被视为不可见代码块："
+msgstr ""
+"形如 ``/* idris\n"
+" ... \n"
+"*/`` 的注释块会被视为不可见代码块："
 
 #: ../source/reference/literate.rst:218 4e2db7875fd14e94bca20a7dcc2e8636
 msgid "Code lines using ``#raw`` function are not supported."
@@ -257,3 +279,4 @@ msgid ""
 "Specifications can be given using ``#raw`` function with the language and"
 " block being set, e.g.::"
 msgstr "规范内容可用 ``#raw`` 函数并设置语言和块来表示，例如："
+

@@ -7,14 +7,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Idris2 0.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-05-16 09:52+0800\n"
+"POT-Creation-Date: 2026-12-31 16:07+0800\n"
 "PO-Revision-Date: 2022-09-03 13:48+0000\n"
 "Last-Translator: grass <hi@grass.show>\n"
 "Language-Team: Chinese (Simplified) <>\n"
+"Language: zh_CN\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.10.3\n"
+"Generated-By: Babel 2.17.0\n"
 
 #: ../source/tutorial/starting.rst:5 d0afb28ff8594f01a36488bd561e02bf
 msgid "Getting Started"
@@ -35,10 +36,8 @@ msgid ""
 "Scheme (default, and currently preferred since it is the fastest) or "
 "Racket. You can get one of these from:"
 msgstr ""
-"因为Idris 2 是由 Idris 2 自身实现的，所以要启动它，你可以从生成的 Scheme "
-"源码开始构建。要做到这一点，你需要 Chez Scheme "
-"（默认的，目前首选，因为它是最快的）或 Racket "
-"。你可以从以下地方获得其中之一："
+"因为Idris 2 是由 Idris 2 自身实现的，所以要启动它，你可以从生成的 Scheme 源码开始构建。要做到这一点，你需要 Chez "
+"Scheme （默认的，目前首选，因为它是最快的）或 Racket 。你可以从以下地方获得其中之一："
 
 #: ../source/tutorial/starting.rst:23 e0c592f1f2fd4a98ab953189dac29bbe
 msgid "`Chez Scheme <https://cisco.github.io/ChezScheme/>`_"
@@ -54,8 +53,8 @@ msgid ""
 "distributions. Windows requires some further prerequisites, see :ref"
 ":`windows-install`."
 msgstr ""
-"两者都可以从 MacPorts/Homebrew 和所有主要的 Linux 发行版获得。Windows "
-"需要一些进一步的先决条件，详详见 :ref:`windows-install`。"
+"两者都可以从 MacPorts/Homebrew 和所有主要的 Linux 发行版获得。Windows 需要一些进一步的先决条件，详详见 :ref"
+":`windows-install`。"
 
 #: ../source/tutorial/starting.rst:29 524ce6432e4e4995bfc4fd082daefc14
 msgid ""
@@ -63,8 +62,8 @@ msgid ""
 "locally, make sure you run ``./configure --threads`` to build "
 "multithreading support in."
 msgstr ""
-"**注意** ：如果你从源文件安装 Chez Scheme，在本地构建它的时候，确保你运行 "
-"``./configure --threads`` 来构建多线程支持。"
+"**注意** ：如果你从源文件安装 Chez Scheme，在本地构建它的时候，确保你运行 ``./configure --threads`` "
+"来构建多线程支持。"
 
 #: ../source/tutorial/starting.rst:33 9ee241c3ad924e97bff5693f47403083
 msgid "Downloading and Installing"
@@ -79,10 +78,10 @@ msgid ""
 "generated from that.  Once you have unpacked the source, you can install "
 "it as follows::"
 msgstr ""
-"你可以从 `Idris网站 <https://www.idris-lang.org/pages/download.html>`_ "
-"下载Idris 2源代码，或者从Github上的 `idris-lang/Idris2 <https://github.com/"
-"idris-lang/Idris2>`_ 获得最新的开发版本。 这包括Idris 2的源代码和由此产生的 "
-"Scheme 代码。 一旦你解压了源代码，你可以按以下方式安装它："
+"你可以从 `Idris网站 <https://www.idris-lang.org/pages/download.html>`_ 下载Idris "
+"2源代码，或者从Github上的 `idris-lang/Idris2 <https://github.com/idris-"
+"lang/Idris2>`_ 获得最新的开发版本。 这包括Idris 2的源代码和由此产生的 Scheme 代码。 "
+"一旦你解压了源代码，你可以按以下方式安装它："
 
 #: ../source/tutorial/starting.rst:44 a6dc275f3a5a41839cb8301cd22877b4
 msgid ""
@@ -91,11 +90,11 @@ msgid ""
 "``chezscheme``, or ``chezscheme9.5``. If you are building via Racket, you"
 " can install it as follows::"
 msgstr ""
-"其中 `chez` 是 Chez Scheme 编译器的可执行名称。这因系统而异，但通常是 "
-"``scheme`` ， ``chezscheme`` ，或 ``chezscheme9.5`` 中的一种。如果你是通过 "
-"Racket 构建的，你可以按以下方式安装它："
+"其中 `chez` 是 Chez Scheme 编译器的可执行名称。这因系统而异，但通常是 ``scheme`` ， ``chezscheme``"
+" ，或 ``chezscheme9.5`` 中的一种。如果你是通过 Racket 构建的，你可以按以下方式安装它："
 
 #: ../source/tutorial/starting.rst:51 325c4023b2b34c8690f510af29c7f2bd
+#, python-brace-format
 msgid ""
 "Once you've successfully bootstrapped with any of the above commands, you"
 " can install with the command ``make install``.  This will, by default, "
@@ -103,10 +102,9 @@ msgid ""
 "options in ``config.mk``. For example, to install into ``/usr/local``, "
 "you can edit the ``IDRIS2_PREFIX`` as follows::"
 msgstr ""
-"一旦你用上述任何一个命令成功启动，你就可以用 ``make install`` 命令进行安装。 "
-"默认情况下，这将安装到 ``${HOME}/.idris2`` 。你可以通过编辑 ``config.mk`` "
-"中的选项来改变这个。例如，要安装到 ``/usr/local`` ，你可以编辑 "
-"``IDRIS2_PREFIX`` ，如下所示："
+"一旦你用上述任何一个命令成功启动，你就可以用 ``make install`` 命令进行安装。 默认情况下，这将安装到 "
+"``${HOME}/.idris2`` 。你可以通过编辑 ``config.mk`` 中的选项来改变这个。例如，要安装到 "
+"``/usr/local`` ，你可以编辑 ``IDRIS2_PREFIX`` ，如下所示："
 
 #: ../source/tutorial/starting.rst:60 54883afe214a42278a7a29465f6e49f8
 msgid "Installing from a Package Manager"
@@ -132,19 +130,34 @@ msgid ""
 "with all the requirements by running following command::"
 msgstr "如果你使用的是基于 Arch 的发行版，你可以通过运行以下命令安装 Idris 2 和所有依赖："
 
-#: ../source/tutorial/starting.rst:79 198501cc7ed94307ae0e5266b995684f
+#: ../source/tutorial/starting.rst:79 6ad18734ea7e47fcbd84ad20f842df0a
+msgid "Installing Using DNF"
+msgstr "使用 DNF 进行安装"
+
+#: ../source/tutorial/starting.rst:81 cc00de1c1eec4785b065bb82791bd3f3
+msgid ""
+"If you are using a Fedora based distro or EPEL you can install idris2 "
+"with::"
+msgstr "如果你使用的是基于 Fedora 的发行版或 EPEL，可以使用以下命令安装 idris2："
+
+#: ../source/tutorial/starting.rst:85 59762cf216744b02aac01b2ea680456e
+msgid ""
+"See the `Fedora package page "
+"<https://src.fedoraproject.org/rpms/idris2>`_ for details."
+msgstr "详情请参见 `Fedora 软件包页面 <https://src.fedoraproject.org/rpms/idris2>`_。"
+
+#: ../source/tutorial/starting.rst:88 198501cc7ed94307ae0e5266b995684f
 msgid "Checking Installation"
 msgstr "检查安装"
 
-#: ../source/tutorial/starting.rst:81 4e3b6b6b83e34cc9af2e520cbbbec973
+#: ../source/tutorial/starting.rst:90 4e3b6b6b83e34cc9af2e520cbbbec973
 msgid ""
 "To check that installation has succeeded, and to write your first Idris "
 "program, create a file called ``hello.idr`` containing the following "
 "text:"
-msgstr "为了检查安装是否成功，并编写你的第一个 Idris 程序，创建一个名为 ``hello.idr``"
-" 的文件，并包含以下文本："
+msgstr "为了检查安装是否成功，并编写你的第一个 Idris 程序，创建一个名为 ``hello.idr`` 的文件，并包含以下文本："
 
-#: ../source/tutorial/starting.rst:92 ac234a4cf16c4f918409303c3f5bee31
+#: ../source/tutorial/starting.rst:101 ac234a4cf16c4f918409303c3f5bee31
 msgid ""
 "If you are familiar with Haskell, it should be fairly clear what the "
 "program is doing and how it works, but if not, we will explain the "
@@ -154,74 +167,68 @@ msgid ""
 "compiled Chez Scheme program, in the destination directory ``build/exec``"
 " which you can run:"
 msgstr ""
-"如果你熟悉 Haskell ，应该相当清楚这个程序在做什么以及如何工作，如果不熟悉，我"
-"们将在后面解释细节。你可以通过在 shell 提示符下输入 ``idris2 hello.idr -o "
-"hello`` 来将程序编译成可执行文件。默认情况下，这将创建一个名为 ``hello`` "
-"的可执行程序，它将调用一个生成和编译的 Chez Scheme 程序，在目标目录 ``build/"
-"exec`` 中，你可以运行它："
+"如果你熟悉 Haskell ，应该相当清楚这个程序在做什么以及如何工作，如果不熟悉，我们将在后面解释细节。你可以通过在 shell 提示符下输入 "
+"``idris2 hello.idr -o hello`` 来将程序编译成可执行文件。默认情况下，这将创建一个名为 ``hello`` "
+"的可执行程序，它将调用一个生成和编译的 Chez Scheme 程序，在目标目录 ``build/exec`` 中，你可以运行它："
 
-#: ../source/tutorial/starting.rst:106 892ac021a0ee4d7bbe02c244992d5b90
+#: ../source/tutorial/starting.rst:115 892ac021a0ee4d7bbe02c244992d5b90
 msgid ""
 "Please note that the dollar sign ``$`` indicates the shell prompt! Some "
 "useful options to the Idris command are:"
 msgstr "请注意，美元符号 ``$`` 表示 shell 提示！ Idris 命令的一些有用的选项是："
 
-#: ../source/tutorial/starting.rst:109 cf9846fef4a343ba9c6ffd6d434a295b
+#: ../source/tutorial/starting.rst:118 cf9846fef4a343ba9c6ffd6d434a295b
 msgid "``-o prog`` to compile to an executable called ``prog``."
 msgstr "``-o prog`` 编译成可执行文件，名为 ``prog`` 。"
 
-#: ../source/tutorial/starting.rst:111 95826281abb94a15a4a664b8792ef67f
+#: ../source/tutorial/starting.rst:120 95826281abb94a15a4a664b8792ef67f
 msgid ""
 "``--check`` type check the file and its dependencies without starting the"
 " interactive environment."
 msgstr "``--check`` 文件类型检查和它的依赖关系，而不启动交互式环境。"
 
-#: ../source/tutorial/starting.rst:113 248cad811bf34e0d99af95639fc5b611
+#: ../source/tutorial/starting.rst:122 248cad811bf34e0d99af95639fc5b611
 msgid ""
 "``--package pkg`` add package as dependency, e.g. ``--package contrib`` "
 "to make use of the contrib package."
-msgstr "``--package pkg`` 添加软件包为依赖项，例如 ``--package contrib`` 表示使用 "
-"contrib 包。"
+msgstr "``--package pkg`` 添加软件包为依赖项，例如 ``--package contrib`` 表示使用 contrib 包。"
 
-#: ../source/tutorial/starting.rst:115 6d2b5577fd7e4149ade95db84c40e7cd
+#: ../source/tutorial/starting.rst:124 6d2b5577fd7e4149ade95db84c40e7cd
 msgid "``--help`` display usage summary and command line options."
 msgstr "``--help`` 显示使用摘要和命令行选项。"
 
-#: ../source/tutorial/starting.rst:117 cfc8ae60471b4795b8475a5bd3959c5b
+#: ../source/tutorial/starting.rst:126 cfc8ae60471b4795b8475a5bd3959c5b
 msgid ""
 "You can find out more about compiling to executables in Section :ref"
 ":`sect-execs`."
 msgstr "你可以在 :ref:`sect-execs` 一节中找到更多关于编译成可执行文件的信息。"
 
-#: ../source/tutorial/starting.rst:121 bb867e223eb5440f9d4292317769992e
+#: ../source/tutorial/starting.rst:130 bb867e223eb5440f9d4292317769992e
 msgid "The Interactive Environment"
 msgstr "交互式环境"
 
-#: ../source/tutorial/starting.rst:123 05d72c65412e4d4abdb37743ff919773
+#: ../source/tutorial/starting.rst:132 05d72c65412e4d4abdb37743ff919773
 msgid ""
 "Entering ``idris2`` at the shell prompt starts up the interactive "
 "environment. You should see something like the following:"
-msgstr "在 shell 提示符下输入 ``idris2`` "
-"，就会启动交互式环境。你应该看到类似下面的内容："
+msgstr "在 shell 提示符下输入 ``idris2`` ，就会启动交互式环境。你应该看到类似下面的内容："
 
-#: ../source/tutorial/starting.rst:128 f97d3a52ee724cc0adcf724d50b37cb2
+#: ../source/tutorial/starting.rst:137 f97d3a52ee724cc0adcf724d50b37cb2
 msgid ""
-"This gives a ``ghci`` style interface which allows evaluation of, as well"
-" as type checking of, expressions; theorem proving, compilation; editing;"
-" and various other operations. The command ``:?`` gives a list of "
-"supported commands. Below, we see an example run in which ``hello.idr`` "
-"is loaded, the type of ``main`` is checked and then the program is "
-"compiled to the executable file ``hello``, available in the destination "
-"directory ``build/exec/``. Type checking a file, if successful, creates a"
-" bytecode version of the file (in this case ``build/ttc/hello.ttc``) to "
-"speed up loading in future. The bytecode is regenerated if the source "
-"file changes."
+"This gives a ``ghci``-style interface which allows evaluation and type "
+"checking of expressions, theorem proving, compilation, editing, and "
+"various other operations. The command ``:?`` gives a list of supported "
+"commands. Below, we see an example run in which ``hello.idr`` is loaded, "
+"the type of ``main`` is checked and then the program is compiled to the "
+"executable file ``hello``, available in the destination directory "
+"``build/exec/``. Type checking a file, if successful, creates a bytecode "
+"version of the file (in this case ``build/ttc/hello.ttc``) to speed up "
+"loading in future. The bytecode is regenerated if the source file "
+"changes."
 msgstr ""
-"这给出了一个 ``ghci`` 风格的界面，允许对表达式进行求值以及类型检查；定理证明"
-"、编译；编辑；以及其他各种操作。命令 ``:?`` "
-"给出了一个支持的命令列表。下面，我们看到一个运行的例子，其中 ``hello.idr`` "
-"被加载， ``main`` 的类型被检查，然后程序被编译为可执行文件 ``hello`` ，"
-"可在目标目录 ``build/exec/`` "
-"中获得。对文件进行类型检查，如果成功的话，会创建一个文件的字节码版本（"
-"在本例中是 ``build/ttc/hello.ttc`` "
-"），以加快未来的加载速度。如果源文件发生变化，则重新生成字节码。"
+"它提供了一个 ``ghci`` 风格的界面，可用于表达式的求值与类型检查、定理证明、编译、编辑以及各种其他操作。"
+"命令 ``:?`` 会给出受支持的命令列表。下面是一个运行示例：其中 ``hello.idr`` 被加载，``main`` "
+"的类型被检查，然后该程序被编译为可执行文件 ``hello``，并位于目标目录 ``build/exec/`` "
+"中。对文件进行类型检查，如果成功，会创建该文件的字节码版本（在本例中是 ``build/ttc/hello.ttc``），"
+"以加快将来的加载速度。如果源文件发生变化，字节码会被重新生成。"
+

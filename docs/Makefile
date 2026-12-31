@@ -7,6 +7,8 @@ SPHINXOPTS    ?=
 SPHINXBUILD   ?= sphinx-build
 SOURCEDIR     = source
 BUILDDIR      = build
+POTSDIR       = pots
+LOCALE        ?= zh_CN
 
 # Put it first so that "make" without argument is like "make help".
 help:
@@ -17,20 +19,24 @@ help:
 # Catch-all target: route all unknown targets to Sphinx using the new
 # "make mode" option.  $(O) is meant as a shortcut for $(SPHINXOPTS).
 %: Makefile
-	@$(SPHINXBUILD) -M $@ "$(SOURCEDIR)" "$(BUILDDIR)" $(SPHINXOPTS) $(O)  -D "language=zh_CN"
-
+	@$(SPHINXBUILD) -M $@ "$(SOURCEDIR)" "$(BUILDDIR)" $(SPHINXOPTS) $(O) -D "language=$(LOCALE)"
 
 .PHONY: pots
 pots:
-	@$(SPHINXBUILD) -b gettext ./source pots  
+	@rm -rf "$(POTSDIR)"
+	@$(SPHINXBUILD) -b gettext -d "$(BUILDDIR)/.doctrees-gettext" "$(SOURCEDIR)" "$(POTSDIR)"
 
 .PHONY: update
 update: pots
-	sphinx-intl update -p pots -l zh_CN
-	
-.PHONY: py
-py:
-	source .venv/bin/activate
+	sphinx-intl update -p "$(POTSDIR)" -l "$(LOCALE)"
+
+.PHONY: check
+check:
+	@failed=0; \
+	for f in $$(find "locales/$(LOCALE)/LC_MESSAGES" -name '*.po' | sort); do \
+		msgfmt --check -o /dev/null "$$f" || failed=1; \
+	done; \
+	exit $$failed
 
 .PHONY: stat
 stat:
