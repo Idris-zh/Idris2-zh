@@ -524,7 +524,7 @@ msgid ""
 "... we'll get an error, because the ``_`` has been bound as a new name. "
 "Both ``?`` and ``_`` are represented in ``RawImp`` by the ``Implicit`` "
 "constructor, which has a boolean flag meaning \"bind if unresolved\"."
-msgstr "...则会报错，因为 ``_`` 被绑定为新名称。``?`` 和 ``_`` 在 ``RawImp`` 中都由 ``Implicit`` 构造器表示，带有一个布尔标志，表示"未解决时绑定"。"
+msgstr "...则会报错，因为 ``_`` 被绑定为新名称。``?`` 和 ``_`` 在 ``RawImp`` 中都由 ``Implicit`` 构造器表示，带有一个布尔标志，表示\"未解决时绑定\"。"
 
 #: ../source/implementation/overview.rst:353 794fb17b74ca432c9d730f5fc191ad2a
 msgid ""

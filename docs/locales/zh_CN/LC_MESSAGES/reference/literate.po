@@ -32,7 +32,7 @@ msgid ""
 "Anything else is ignored. Idris2 also provides support for recognising "
 "both 'visible' and 'invisible' code blocks using 'native features' of "
 "each literate style."
-msgstr "unlit 设计时假定正在解析类似 markdown 的语言。unlit 由词法分析器（Lexer）根据指定的文学风格识别代码块和代码行，其他内容会被忽略。Idris2 还支持利用各文学风格的"原生特性"识别"可见"和"不可见"代码块。"
+msgstr "unlit 设计时假定正在解析类似 markdown 的语言。unlit 由词法分析器（Lexer）根据指定的文学风格识别代码块和代码行，其他内容会被忽略。Idris2 还支持利用各文学风格的\"原生特性\"识别\"可见\"和\"不可见\"代码块。"
 
 #: ../source/reference/literate.rst:14 b2976de2f416432290305682426d3f66
 msgid "A literate style consists of:"

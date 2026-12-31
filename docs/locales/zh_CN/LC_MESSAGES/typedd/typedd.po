@@ -283,7 +283,7 @@ msgstr "在第 10-2 节后练习 4 的 ``VList`` 视图中，请从 ``contrib`` 
 
 #: ../source/typedd/typedd.rst:309 2845ffd4ac3c4b8184b7e7ffeff9a2aa
 msgid "In ``DataStore.idr``: Well this is embarrassing - I've no idea how Idris 1 lets this through! I think perhaps it's too \"helpful\" when solving unification problems. To fix it, add an extra parameter ``schema`` to ``StoreView``, and change the type of ``SNil`` to be explicit that the ``empty`` is the function defined in ``DataStore``. Also add ``entry`` and ``store`` as explicit arguments to ``SAdd``:"
-msgstr "在 ``DataStore.idr`` 中：这有点尴尬——我也不清楚 Idris 1 是怎么让它通过的！可能是它在统一时太"热心"了。修正方法：为 ``StoreView`` 增加一个 ``schema`` 参数，并将 ``SNil`` 的类型改为显式指定 ``empty`` 是 ``DataStore`` 中定义的函数。同时将 ``SAdd`` 的 ``entry`` 和 ``store`` 参数显式写出："
+msgstr "在 ``DataStore.idr`` 中：这有点尴尬——我也不清楚 Idris 1 是怎么让它通过的！可能是它在统一时太\"热心\"了。修正方法：为 ``StoreView`` 增加一个 ``schema`` 参数，并将 ``SNil`` 的类型改为显式指定 ``empty`` 是 ``DataStore`` 中定义的函数。同时将 ``SAdd`` 的 ``entry`` 和 ``store`` 参数显式写出："
 
 #: ../source/typedd/typedd.rst:322 8b9fa55ecf6f484e8c97037d498405ca
 msgid "Since ``size`` is as explicit argument in the ``DataStore`` record, it also needs to be relevant in the type of ``storeViewHelp``:"
